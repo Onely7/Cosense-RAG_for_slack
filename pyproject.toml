@@ -1,0 +1,35 @@
+[project]
+name = "cosense-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch ==2.6.0+cu124",
+    "torchvision ==0.21.0+cu124",
+    "chromadb>=1.0.15",
+    "langchain>=0.3.26",
+    "langchain-chroma>=0.2.4",
+    "langchain-community>=0.3.27",
+    "langchain-huggingface>=0.3.0",
+    "langchain-openai>=0.3.27",
+    "openai>=1.93.0",
+    "python-dotenv>=1.1.1",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=5.0.0",
+    "sentencepiece>=0.2.0",
+    "unstructured>=0.18.2",
+    "aiohttp>=3.12.13",
+    "asyncpg>=0.30.0",
+    "fastapi>=0.115.14",
+    "gunicorn>=23.0.0",
+    "pyngrok>=7.2.11",
+    "slack-bolt>=1.23.0",
+    "uvicorn>=0.35.0",
+]
+
+[tool.uv]
+find-links = [
+    "https://download.pytorch.org/whl/cu124/torch",
+    "https://download.pytorch.org/whl/cu124/torchvision",
+]
